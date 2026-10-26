@@ -59,7 +59,6 @@
   <div class="max-w-7xl mx-auto px-4 md:px-8">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
       <div class="lg:col-span-7 flex flex-col items-start gap-6">
-        <span class="inline-flex items-center gap-2 bg-yellow/30 border border-yellow px-3 py-1.5 rounded-md text-sm font-bold uppercase tracking-wider text-ink"><svg class="ms !w-[18px] !h-[18px]" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="m393-165 279-335H492l36-286-253 366h154l-36 255Zm-73 85 40-280H160l360-520h80l-40 320h240L400-80h-80Zm154-396Z"/></svg>Atendimento ágil em Assis e região</span>
         <h1 class="font-display text-5xl md:text-7xl font-extrabold text-ink leading-[0.95] tracking-tight">Aluguel de Caçambas e <span class="text-green">Containers</span> em Assis - SP</h1>
         <p class="text-lg text-muted max-w-2xl leading-relaxed">A solução ideal para sua obra ou reforma. Locações diárias, planos mensais e venda de terra com agilidade e frota própria.</p>
         <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto pt-1">
@@ -72,11 +71,22 @@
         </div>
       </div>
       <div class="lg:col-span-5">
-        <div class="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white group">
-          <img class="w-full h-[320px] md:h-[420px] object-cover group-hover:scale-105 transition-transform duration-500" src="img/hero-entrega.jpg" alt="Caminhão da DISK CAÇAMBA colocando uma caçamba na rua em Assis" width="1079" height="607">
-          <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-sm p-4 rounded-xl border border-line flex items-center justify-between gap-3">
-            <div><p class="font-display text-2xl font-bold text-ink leading-none">Frota própria</p><p class="text-sm text-muted mt-1">Atendemos Assis e região</p></div>
-            <div class="w-12 h-12 rounded-lg bg-yellow flex items-center justify-center shrink-0"><svg class="ms !w-[26px] !h-[26px] text-green" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M224.12-161q-49.12 0-83.62-34.42Q106-229.83 106-279H40v-461q0-24 18-42t42-18h579v167h105l136 181v173h-71q0 49.17-34.38 83.58Q780.24-161 731.12-161t-83.62-34.42Q613-229.83 613-279H342q0 49-34.38 83.5t-83.5 34.5Zm-.12-60q24 0 41-17t17-41q0-24-17-41t-41-17q-24 0-41 17t-17 41q0 24 17 41t41 17Zm507 0q24 0 41-17t17-41q0-24-17-41t-41-17q-24 0-41 17t-17 41q0 24 17 41t41 17Zm-52-204h186L754-573h-75v148Z"/></svg></div>
+        <div class="carousel relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white h-[320px] md:h-[420px] bg-night" aria-roledescription="carrossel" aria-label="Fotos da DISK CAÇAMBA">
+          <div class="carousel-track flex h-full transition-transform duration-500 ease-out">
+            <img class="w-full h-full object-cover shrink-0" src="img/hero-entrega.jpg" alt="Caminhão da DISK CAÇAMBA colocando uma caçamba na rua em Assis" width="1079" height="607" draggable="false">
+            <img class="w-full h-full object-cover shrink-0" src="img/transporte.jpg" alt="Caminhão da DISK CAÇAMBA transportando caçamba e container" loading="lazy" width="1079" height="607" draggable="false">
+            <img class="w-full h-full object-cover shrink-0" src="img/frota.jpg" alt="Três caminhões da frota da DISK CAÇAMBA" loading="lazy" width="1079" height="607" draggable="false">
+            <img class="w-full h-full object-cover shrink-0" src="img/containers.jpg" alt="Container e caçamba da DISK CAÇAMBA" loading="lazy" width="1079" height="607" draggable="false">
+            <img class="w-full h-full object-cover shrink-0" src="img/sede.jpg" alt="Sede da DISK CAÇAMBA em Assis com caminhão na garagem" loading="lazy" width="1079" height="607" draggable="false">
+          </div>
+          <button type="button" class="carousel-prev absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 text-ink flex items-center justify-center shadow-md hover:bg-yellow transition-colors" aria-label="Foto anterior"><svg class="ms !w-[24px] !h-[24px]" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M560-240 320-480l240-240 56 56-184 184 184 184-56 56Z"/></svg></button>
+          <button type="button" class="carousel-next absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 text-ink flex items-center justify-center shadow-md hover:bg-yellow transition-colors" aria-label="Próxima foto"><svg class="ms !w-[24px] !h-[24px]" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></button>
+          <div class="absolute bottom-4 left-0 right-0 flex justify-center gap-2">
+            <button type="button" class="carousel-dot w-2.5 h-2.5 rounded-full bg-white/60 transition-all" aria-label="Foto 1"></button>
+            <button type="button" class="carousel-dot w-2.5 h-2.5 rounded-full bg-white/60 transition-all" aria-label="Foto 2"></button>
+            <button type="button" class="carousel-dot w-2.5 h-2.5 rounded-full bg-white/60 transition-all" aria-label="Foto 3"></button>
+            <button type="button" class="carousel-dot w-2.5 h-2.5 rounded-full bg-white/60 transition-all" aria-label="Foto 4"></button>
+            <button type="button" class="carousel-dot w-2.5 h-2.5 rounded-full bg-white/60 transition-all" aria-label="Foto 5"></button>
           </div>
         </div>
       </div>
@@ -158,20 +168,6 @@
   </div>
 </article>
     </div>
-  </div>
-</section>
-
-<!-- 5. FAIXA VERDE -->
-<section class="bg-green text-white py-12 px-4 md:px-8">
-  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
-    <div class="flex flex-col md:flex-row items-center gap-4">
-      <div class="w-16 h-16 rounded-2xl bg-yellow text-green flex items-center justify-center shrink-0 shadow-lg"><svg class="ms !w-[36px] !h-[36px]" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M540-420q-50 0-85-35t-35-85q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35ZM220-280q-24.75 0-42.37-17.63Q160-315.25 160-340v-400q0-24.75 17.63-42.38Q195.25-800 220-800h640q24.75 0 42.38 17.62Q920-764.75 920-740v400q0 24.75-17.62 42.37Q884.75-280 860-280H220Zm100-60h440q0-42 29-71t71-29v-200q-42 0-71-29t-29-71H320q0 42-29 71t-71 29v200q42 0 71 29t29 71Zm480 180H100q-24.75 0-42.37-17.63Q40-195.25 40-220v-460h60v460h700v60ZM220-340v-400 400Z"/></svg></div>
-      <div>
-        <h3 class="font-display text-3xl md:text-4xl font-extrabold text-yellow leading-none">Primeira locação: pagamento na entrega</h3>
-        <p class="text-lg text-white/85 mt-1">Rápido, simples e sem burocracia.</p>
-      </div>
-    </div>
-    <a class="bg-wa hover:bg-[#25D366] text-white px-8 py-4 rounded-xl font-display text-xl font-bold uppercase tracking-wide flex items-center gap-2 shadow-lg transition-transform hover:scale-105 shrink-0" href="https://wa.me/5518997511524?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20pedir%20uma%20ca%C3%A7amba." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" class="w-5 h-5" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884M20.463 3.488A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Chamar no WhatsApp</a>
   </div>
 </section>
 
@@ -288,5 +284,47 @@
   </a>
 </div>
 <script>document.getElementById('ano').textContent=new Date().getFullYear();</script>
+<script>
+(function () {
+  var root = document.querySelector('.carousel');
+  if (!root) return;
+  var track = root.querySelector('.carousel-track');
+  var slides = track.children;
+  var dots = root.querySelectorAll('.carousel-dot');
+  var total = slides.length, atual = 0, timer = null;
+  var parado = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function mostrar(i) {
+    atual = (i + total) % total;
+    track.style.transform = 'translateX(-' + (atual * 100) + '%)';
+    dots.forEach(function (d, n) {
+      d.classList.toggle('bg-yellow', n === atual);
+      d.classList.toggle('w-6', n === atual);
+      d.classList.toggle('bg-white/60', n !== atual);
+      d.setAttribute('aria-current', n === atual ? 'true' : 'false');
+    });
+  }
+  function iniciar() { if (!parado) { parar(); timer = setInterval(function () { mostrar(atual + 1); }, 4000); } }
+  function parar() { clearInterval(timer); }
+
+  root.querySelector('.carousel-prev').addEventListener('click', function () { mostrar(atual - 1); iniciar(); });
+  root.querySelector('.carousel-next').addEventListener('click', function () { mostrar(atual + 1); iniciar(); });
+  dots.forEach(function (d, n) { d.addEventListener('click', function () { mostrar(n); iniciar(); }); });
+  root.addEventListener('mouseenter', parar);
+  root.addEventListener('mouseleave', iniciar);
+
+  var x0 = null;
+  root.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; parar(); }, { passive: true });
+  root.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 40) mostrar(atual + (dx < 0 ? 1 : -1));
+    x0 = null; iniciar();
+  });
+
+  mostrar(0);
+  iniciar();
+})();
+</script>
 </body>
 </html>
