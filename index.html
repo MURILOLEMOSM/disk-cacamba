@@ -74,16 +74,11 @@
             <img class="w-full h-full object-cover shrink-0" src="img/frota.jpg" alt="Três caminhões da frota da DISK CAÇAMBA" loading="lazy" width="1079" height="607" draggable="false">
             <img class="w-full h-full object-cover shrink-0" src="img/containers.jpg" alt="Container e caçamba da DISK CAÇAMBA" loading="lazy" width="1079" height="607" draggable="false">
             <img class="w-full h-full object-cover shrink-0" src="img/sede.jpg" alt="Sede da DISK CAÇAMBA em Assis com caminhão na garagem" loading="lazy" width="1079" height="607" draggable="false">
+            <img class="w-full h-full object-cover shrink-0" src="img/assis.jpg" alt="Caçamba da DISK CAÇAMBA ao lado do monumento de São Francisco em Assis" loading="lazy" width="1100" height="893" draggable="false">
           </div>
           <button type="button" class="carousel-prev absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 text-ink flex items-center justify-center shadow-md hover:bg-yellow transition-colors" aria-label="Foto anterior"><svg class="ms !w-[24px] !h-[24px]" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M560-240 320-480l240-240 56 56-184 184 184 184-56 56Z"/></svg></button>
           <button type="button" class="carousel-next absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 text-ink flex items-center justify-center shadow-md hover:bg-yellow transition-colors" aria-label="Próxima foto"><svg class="ms !w-[24px] !h-[24px]" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></button>
-          <div class="absolute bottom-4 left-0 right-0 flex justify-center gap-2">
-            <button type="button" class="carousel-dot w-2.5 h-2.5 rounded-full bg-white/60 transition-all" aria-label="Foto 1"></button>
-            <button type="button" class="carousel-dot w-2.5 h-2.5 rounded-full bg-white/60 transition-all" aria-label="Foto 2"></button>
-            <button type="button" class="carousel-dot w-2.5 h-2.5 rounded-full bg-white/60 transition-all" aria-label="Foto 3"></button>
-            <button type="button" class="carousel-dot w-2.5 h-2.5 rounded-full bg-white/60 transition-all" aria-label="Foto 4"></button>
-            <button type="button" class="carousel-dot w-2.5 h-2.5 rounded-full bg-white/60 transition-all" aria-label="Foto 5"></button>
-          </div>
+          <div class="carousel-dots absolute bottom-4 left-0 right-0 flex justify-center gap-2"></div>
         </div>
       </div>
     </div>
@@ -172,33 +167,38 @@
       <h2 class="font-display text-5xl md:text-6xl font-extrabold text-white mt-4 leading-none">Quem faz o trabalho por você</h2>
       <p class="text-white/80 mt-3">Frota própria, pronta para atender Assis e região com agilidade.</p>
     </div>
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-<figure class="bg-yellow rounded-2xl overflow-hidden border border-yellow shadow-sm hover:shadow-lg transition-all group">
-  <div class="h-56 overflow-hidden relative">
-    <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="img/sede.jpg" alt="Sede da DISK CAÇAMBA em Assis com caminhão na garagem" loading="lazy">
-    <span class="absolute top-3 left-3 bg-white/90 px-2.5 py-1 rounded-md text-xs font-bold uppercase tracking-wider text-ink">Sede</span>
-  </div>
-  <figcaption class="p-5"><h4 class="font-display text-2xl font-bold text-ink">Nossa sede</h4><p class="text-sm text-ink/75 mt-1">Av. Félix de Castro, 271, em Assis.</p></figcaption>
-</figure><figure class="bg-yellow rounded-2xl overflow-hidden border border-yellow shadow-sm hover:shadow-lg transition-all group">
-  <div class="h-56 overflow-hidden relative">
-    <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="img/transporte.jpg" alt="Caminhão da DISK CAÇAMBA transportando caçamba e container" loading="lazy">
-    <span class="absolute top-3 left-3 bg-white/90 px-2.5 py-1 rounded-md text-xs font-bold uppercase tracking-wider text-ink">Transporte</span>
-  </div>
-  <figcaption class="p-5"><h4 class="font-display text-2xl font-bold text-ink">Transporte de caçambas</h4><p class="text-sm text-ink/75 mt-1">Caminhão próprio levando a caçamba até a sua obra.</p></figcaption>
-</figure><figure class="bg-yellow rounded-2xl overflow-hidden border border-yellow shadow-sm hover:shadow-lg transition-all group">
-  <div class="h-56 overflow-hidden relative">
-    <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="img/containers.jpg" alt="Container e caçamba da DISK CAÇAMBA" loading="lazy">
-    <span class="absolute top-3 left-3 bg-white/90 px-2.5 py-1 rounded-md text-xs font-bold uppercase tracking-wider text-ink">Equipamentos</span>
-  </div>
-  <figcaption class="p-5"><h4 class="font-display text-2xl font-bold text-ink">Containers e caçambas</h4><p class="text-sm text-ink/75 mt-1">Container e caçamba prontos para a obra.</p></figcaption>
-</figure><figure class="bg-yellow rounded-2xl overflow-hidden border border-yellow shadow-sm hover:shadow-lg transition-all group">
-  <div class="h-56 overflow-hidden relative">
-    <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="img/frota.jpg" alt="Três caminhões da frota da DISK CAÇAMBA" loading="lazy">
-    <span class="absolute top-3 left-3 bg-white/90 px-2.5 py-1 rounded-md text-xs font-bold uppercase tracking-wider text-ink">Frota</span>
-  </div>
-  <figcaption class="p-5"><h4 class="font-display text-2xl font-bold text-ink">Frota própria</h4><p class="text-sm text-ink/75 mt-1">Nossos caminhões, prontos para atender Assis e região.</p></figcaption>
-</figure>
+    <div class="carousel relative max-w-4xl mx-auto rounded-2xl overflow-hidden bg-yellow shadow-2xl border-4 border-yellow" aria-roledescription="carrossel" aria-label="Fotos da frota e da sede">
+      <!-- Para incluir outra foto, copie um bloco <figure> e troque imagem e texto. -->
+      <div class="carousel-track flex transition-transform duration-500 ease-out">
+        <figure class="w-full shrink-0 flex flex-col">
+          <img class="w-full aspect-[4/3] md:aspect-[3/2] object-cover" src="img/frota.jpg" alt="Três caminhões da frota da DISK CAÇAMBA" loading="lazy" width="1000" height="750" draggable="false">
+          <figcaption class="p-5 md:px-7 flex-1"><h3 class="font-display text-2xl md:text-3xl font-bold text-ink leading-none">Frota própria</h3><p class="text-ink/80 mt-1">Nossos caminhões, prontos para atender Assis e região.</p></figcaption>
+        </figure>
+        <figure class="w-full shrink-0 flex flex-col">
+          <img class="w-full aspect-[4/3] md:aspect-[3/2] object-cover" src="img/hero-entrega.jpg" alt="Caminhão da DISK CAÇAMBA colocando uma caçamba na rua em Assis" loading="lazy" width="1079" height="607" draggable="false">
+          <figcaption class="p-5 md:px-7 flex-1"><h3 class="font-display text-2xl md:text-3xl font-bold text-ink leading-none">Entrega na sua obra</h3><p class="text-ink/80 mt-1">A caçamba vai até você e a gente busca depois.</p></figcaption>
+        </figure>
+        <figure class="w-full shrink-0 flex flex-col">
+          <img class="w-full aspect-[4/3] md:aspect-[3/2] object-cover" src="img/transporte.jpg" alt="Caminhão da DISK CAÇAMBA transportando caçamba e container" loading="lazy" width="1000" height="564" draggable="false">
+          <figcaption class="p-5 md:px-7 flex-1"><h3 class="font-display text-2xl md:text-3xl font-bold text-ink leading-none">Transporte de caçambas</h3><p class="text-ink/80 mt-1">Caminhão próprio levando a caçamba até a sua obra.</p></figcaption>
+        </figure>
+        <figure class="w-full shrink-0 flex flex-col">
+          <img class="w-full aspect-[4/3] md:aspect-[3/2] object-cover" src="img/containers.jpg" alt="Container e caçamba da DISK CAÇAMBA" loading="lazy" width="1000" height="473" draggable="false">
+          <figcaption class="p-5 md:px-7 flex-1"><h3 class="font-display text-2xl md:text-3xl font-bold text-ink leading-none">Containers e caçambas</h3><p class="text-ink/80 mt-1">Container e caçamba prontos para a obra.</p></figcaption>
+        </figure>
+        <figure class="w-full shrink-0 flex flex-col">
+          <img class="w-full aspect-[4/3] md:aspect-[3/2] object-cover" src="img/sede.jpg" alt="Sede da DISK CAÇAMBA em Assis com caminhão na garagem" loading="lazy" width="1000" height="480" draggable="false">
+          <figcaption class="p-5 md:px-7 flex-1"><h3 class="font-display text-2xl md:text-3xl font-bold text-ink leading-none">Nossa sede</h3><p class="text-ink/80 mt-1">Av. Félix de Castro, 271, em Assis.</p></figcaption>
+        </figure>
+        <figure class="w-full shrink-0 flex flex-col">
+          <img class="w-full aspect-[4/3] md:aspect-[3/2] object-cover object-top" src="img/assis.jpg" alt="Caçamba da DISK CAÇAMBA ao lado do monumento de São Francisco em Assis" loading="lazy" width="1100" height="893" draggable="false">
+          <figcaption class="p-5 md:px-7 flex-1"><h3 class="font-display text-2xl md:text-3xl font-bold text-ink leading-none">Presente em toda Assis</h3><p class="text-ink/80 mt-1">Nossa caçamba ao lado do monumento de São Francisco.</p></figcaption>
+        </figure>
+      </div>
+      <button type="button" class="carousel-prev left-3 absolute top-[calc(50%-2.75rem)] -translate-y-1/2 w-11 h-11 rounded-full bg-white/90 text-ink flex items-center justify-center shadow-md hover:bg-yellow transition-colors" aria-label="Foto anterior"><svg class="ms !w-[24px] !h-[24px]" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M560-240 320-480l240-240 56 56-184 184 184 184-56 56Z"/></svg></button>
+      <button type="button" class="carousel-next right-3 absolute top-[calc(50%-2.75rem)] -translate-y-1/2 w-11 h-11 rounded-full bg-white/90 text-ink flex items-center justify-center shadow-md hover:bg-yellow transition-colors" aria-label="Próxima foto"><svg class="ms !w-[24px] !h-[24px]" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></button>
     </div>
+    <div class="carousel-dots flex justify-center gap-2 mt-5"></div>
   </div>
 </section>
 
@@ -226,9 +226,23 @@
     </div>
   </div>
 </section>
+<!-- 8. VENHA NOS CONHECER -->
+<section class="py-16 md:py-20 bg-green" id="localizacao">
+  <div class="max-w-7xl mx-auto px-4 md:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <h2 class="font-display text-5xl md:text-6xl font-extrabold text-white leading-none">Venha nos conhecer</h2>
+      <p class="text-white/85 text-lg mt-3">Av. Félix de Castro, 271, Assis - SP</p>
+      <p class="text-white/85 mt-1">Seg a sex, 07h às 18h. Sábado, 07h às 12h.</p>
+    </div>
+    <a class="group block relative max-w-5xl mx-auto rounded-2xl overflow-hidden border-4 border-yellow shadow-2xl bg-mint" href="https://www.google.com/maps/dir/?api=1&amp;destination=Disk%20Ca%C3%A7amba%2C%20Av.%20F%C3%A9lix%20de%20Castro%2C%20271%2C%20Assis%20-%20SP&amp;destination_place_id=ChIJ5cXlXXM5lZQRB-2aeh7QMLk" target="_blank" rel="noopener" aria-label="Abrir no Google Maps a rota até a DISK CAÇAMBA">
+      <iframe class="block w-full h-[380px] md:h-[460px] pointer-events-none" src="https://www.google.com/maps?q=Disk%20Ca%C3%A7amba%2C%20Av.%20F%C3%A9lix%20de%20Castro%2C%20271%2C%20Assis%20-%20SP&amp;z=16&amp;hl=pt-BR&amp;output=embed" title="Mapa com a localização da DISK CAÇAMBA" loading="lazy" tabindex="-1" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <span class="flex items-center justify-center gap-3 bg-yellow group-hover:bg-white text-ink px-6 py-4 font-display text-xl font-bold uppercase tracking-wide transition-colors"><svg class="ms " viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M480.09-490q28.91 0 49.41-20.59 20.5-20.59 20.5-49.5t-20.59-49.41q-20.59-20.5-49.5-20.5t-49.41 20.59q-20.5 20.59-20.5 49.5t20.59 49.41q20.59 20.5 49.5 20.5ZM480-159q133-121 196.5-219.5T740-552q0-117.79-75.29-192.9Q589.42-820 480-820t-184.71 75.1Q220-669.79 220-552q0 75 65 173.5T480-159Zm0 79Q319-217 239.5-334.5T160-552q0-150 96.5-239T480-880q127 0 223.5 89T800-552q0 100-79.5 217.5T480-80Zm0-480Z"/></svg>Traçar rota até aqui</span>
+    </a>
+  </div>
+</section>
 </main>
 
-<!-- 8. RODAPÉ -->
+<!-- 9. RODAPÉ -->
 <footer class="bg-night text-white/85 pt-16 pb-24 md:pb-12">
   <div class="max-w-7xl mx-auto px-4 md:px-8">
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/15">
@@ -259,6 +273,7 @@
           <li><a class="hover:text-yellow" href="#containers">Container</a></li>
           <li><a class="hover:text-yellow" href="#frota">Nossa frota</a></li>
           <li><a class="hover:text-yellow" href="#sobre">Sobre a empresa</a></li>
+          <li><a class="hover:text-yellow" href="#localizacao">Como chegar</a></li>
         </ul>
       </div>
     </div>
@@ -269,7 +284,7 @@
   </div>
 </footer>
 
-<!-- 9. BOTÃO FLUTUANTE -->
+<!-- 10. BOTÃO FLUTUANTE -->
 <div class="fixed bottom-5 right-5 z-50 flex items-center group">
   <span class="mr-3 hidden md:block bg-white text-ink px-3 py-1.5 rounded-lg shadow-lg border border-line text-sm font-bold opacity-0 group-hover:opacity-100 translate-x-2 group-hover:translate-x-0 transition-all pointer-events-none">Peça agora no WhatsApp</span>
   <a aria-label="Pedir caçamba pelo WhatsApp" class="w-16 h-16 rounded-full bg-wa hover:bg-[#0E6B47] text-white flex items-center justify-center hover:scale-110 active:scale-95 transition-all relative" style="box-shadow:0 12px 36px rgba(18,140,94,.45)" href="https://wa.me/5518997511524?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20pedir%20uma%20ca%C3%A7amba." target="_blank" rel="noopener">
@@ -278,33 +293,43 @@
 </div>
 <script>document.getElementById('ano').textContent=new Date().getFullYear();</script>
 <script>
-(function () {
-  var root = document.querySelector('.carousel');
-  if (!root) return;
+var TEMPO_POR_FOTO = 2500; // milissegundos
+document.querySelectorAll('.carousel').forEach(function (root) {
   var track = root.querySelector('.carousel-track');
   var slides = track.children;
-  var dots = root.querySelectorAll('.carousel-dot');
-  var total = slides.length, atual = 0, timer = null;
+  var caixa = root.querySelector('.carousel-dots') || root.parentNode.querySelector('.carousel-dots');
+  var total = slides.length, atual = 0, timer = null, visivel = false, dots = [];
   var parado = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  for (var i = 0; i < total; i++) (function (n) {
+    var d = document.createElement('button');
+    d.type = 'button';
+    d.className = 'carousel-dot h-2.5 rounded-full transition-all';
+    d.setAttribute('aria-label', 'Foto ' + (n + 1));
+    d.addEventListener('click', function () { mostrar(n); iniciar(); });
+    caixa.appendChild(d); dots.push(d);
+  })(i);
 
   function mostrar(i) {
     atual = (i + total) % total;
     track.style.transform = 'translateX(-' + (atual * 100) + '%)';
     dots.forEach(function (d, n) {
-      d.classList.toggle('bg-yellow', n === atual);
-      d.classList.toggle('w-6', n === atual);
-      d.classList.toggle('bg-white/60', n !== atual);
-      d.setAttribute('aria-current', n === atual ? 'true' : 'false');
+      var on = n === atual;
+      d.classList.toggle('bg-yellow', on);
+      d.classList.toggle('w-6', on);
+      d.classList.toggle('bg-white/60', !on);
+      d.classList.toggle('w-2.5', !on);
+      d.setAttribute('aria-current', on ? 'true' : 'false');
     });
   }
-  function iniciar() { if (!parado) { parar(); timer = setInterval(function () { mostrar(atual + 1); }, 4000); } }
   function parar() { clearInterval(timer); }
+  function iniciar() { parar(); if (!parado && visivel) timer = setInterval(function () { mostrar(atual + 1); }, TEMPO_POR_FOTO); }
 
   root.querySelector('.carousel-prev').addEventListener('click', function () { mostrar(atual - 1); iniciar(); });
   root.querySelector('.carousel-next').addEventListener('click', function () { mostrar(atual + 1); iniciar(); });
-  dots.forEach(function (d, n) { d.addEventListener('click', function () { mostrar(n); iniciar(); }); });
-  root.addEventListener('mouseenter', parar);
-  root.addEventListener('mouseleave', iniciar);
+  // pausa só com mouse de verdade, para não travar depois de um toque no celular
+  root.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') parar(); });
+  root.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') iniciar(); });
 
   var x0 = null;
   root.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; parar(); }, { passive: true });
@@ -314,10 +339,16 @@
     if (Math.abs(dx) > 40) mostrar(atual + (dx < 0 ? 1 : -1));
     x0 = null; iniciar();
   });
+  root.addEventListener('touchcancel', function () { x0 = null; iniciar(); });
+
+  // só roda quando está na tela, e carrega todas as fotos antes de girar
+  new IntersectionObserver(function (es) {
+    visivel = es[es.length - 1].isIntersecting;
+    if (visivel) { root.querySelectorAll('img').forEach(function (m) { m.loading = 'eager'; }); iniciar(); } else parar();
+  }, { threshold: 0.2 }).observe(root);
 
   mostrar(0);
-  iniciar();
-})();
+});
 </script>
 </body>
 </html>
